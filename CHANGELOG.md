@@ -3,6 +3,51 @@
 Dates are the release dates. Versions follow `major.minor.patch`; while
 SceneKeys is at 0.x, anything may still change.
 
+## 0.9.17 — 2026-11-29
+
+Works until 31 May 2027. 0.9.5 and every build before it stop changing keys on
+30 November 2026: download this one to carry on. Settings from earlier versions
+are read as they are. (0.9.6 to 0.9.16 were never published; their changes are
+here.)
+
+**Setting up a keyboard**
+- The check asks for `F4`, `F5` and `F6` in order instead of `F5` three times,
+  and draws the F-row: each key turns green as it arrives as an F-key. Examples
+  of what F-keys do in apps take turns beside it.
+- When a key arrives as a shortcut, the message says which one (volume, the
+  Menu key, browser Back, the Windows key…), and **How?** opens a page on
+  turning on Fn Lock: Fn + Esc, Fn on its own, Fn + left Shift, the PC's setup
+  screen, and a button that switches a Logitech keyboard with no Fn Lock key.
+- Setting a keyboard up again starts with the same check.
+
+**Settings, redesigned**
+- A tab for each keyboard, over its keys drawn as keycaps: click a key to
+  change it. The grid of drop-downs below is gone.
+- Apps are tiles with their icons: every app set up and every app running now,
+  then the desktop, Other apps and Add an app. Pick one to see its keys, with
+  three choices under each, named for what they do (*Vol −*, *Save As*,
+  *Own…*).
+- Fewer words: a one-line title with a link to the guide; the language and the
+  Logitech option are at the bottom.
+
+**Apps**
+- The first time an F-key does its shortcut in an app SceneKeys knows nothing
+  about, a small tile in the corner offers to let that app keep the key. Once
+  per app and key.
+- Apps whose only window belongs to a hidden one (some WPF apps) are now seen
+  as running, so Settings lists them.
+
+**After sleep**
+- A few seconds after the PC wakes from sleep or hibernation, or you sign back
+  in, SceneKeys starts its key handling, media detection and keyboard detection
+  afresh. Just after waking, Windows can quietly drop a keyboard hook, which
+  left the F-keys plain until SceneKeys was restarted.
+- If no key has reached SceneKeys for ten minutes while the PC is in use, its
+  keyboard hook is renewed. A shortcut stuck for 15 seconds (brightness, say)
+  no longer holds up the ones behind it.
+- New in the tray menu: **Restart SceneKeys**, to do the same by hand.
+  Diagnostics shows when it last started afresh, and why.
+
 ## 0.9.5 — 2026-09-25
 
 Stops changing keys on 30 November 2026, like 0.9.0 and 0.9.2. Settings from

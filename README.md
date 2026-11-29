@@ -19,12 +19,12 @@ F2 in a File Explorer window    → F2 (Rename)
 ```
 
 No driver, no service, no admin rights, and no maker's app needed. One file,
-about 200 KB.
+about 350 KB.
 
 > **Status: early.** Version numbers start at 0.9. It works on the machines it
 > has been tested on; your keyboard may need setting up by hand.
 >
-> **Each build runs until a set date** — 30 November 2026 for this one. After
+> **Each build runs until a set date** — 31 May 2027 for this one. After
 > that it stops changing your F-keys and points you back here for the newer
 > version. Nothing breaks: your keys simply behave as ordinary F-keys again, and
 > your settings are kept. See [How long a build lasts](#how-long-a-build-lasts).
@@ -51,7 +51,7 @@ signed with a paid certificate yet. See [Is it safe?](#is-it-safe) below.
 ## How long a build lasts
 
 SceneKeys is early, and changing fast, so each build has a date written into it
-and stops changing keys after it. This one runs until **30 November 2026**.
+and stops changing keys after it. This one runs until **31 May 2027**.
 
 - **For the last two weeks**, Settings shows a line saying when it stops, and
   the notification area says so once a day. Both link back to this page.
@@ -100,8 +100,11 @@ notification sound doesn't count.
 SceneKeys asks the first time it runs, and whenever a keyboard it doesn't know
 connects. It says which keyboard it is setting up, then takes two steps:
 
-1. **Press `F5` three times.** This checks the keyboard sends F-keys first
-   (Fn Lock on most laptops); setup goes on only once it does.
+1. **Press `F4`, `F5` and `F6`, in that order.** Each turns green as it
+   arrives as an F-key, which shows the keyboard sends F-keys first (Fn Lock on
+   most laptops); setup goes on once all three have. If a key arrives as a
+   shortcut instead, **How?** shows the usual ways to turn on Fn Lock, and
+   switches a Logitech keyboard that has no Fn Lock key, such as the K780.
 2. **Say what's printed on each key**, by hand or from a preset you choose.
    SceneKeys never picks a preset for you from the keyboard's name.
 
@@ -131,15 +134,17 @@ about 55 more — or any key combination you press into the recorder, such as
 `Ctrl`+`Shift`+`T`, or **open an app** of your choosing, such as the maker's
 own (Huawei PC Manager, Lenovo Vantage).
 
-**Per app, per key:** each app gets a row where every F-key is one of three
-things: the keyboard's shortcut, the app's own F-key named for what it does
-there (*Reload* in Chrome, *Rename* in File Explorer, *Save As* in Word), or a
-shortcut you give that app alone — handy when one app's F-key is wasted on you.
-SceneKeys knows the F-keys of about 55 common apps, including Everything and
-file managers such as Total Commander, Directory Opus, XYplorer and FreeCommander,
-and keeps them for those apps with nothing to set up, even ones already open when
-SceneKeys starts. The
-desktop has its own row, separate from File Explorer windows, and an app you
+**Per app, per key:** each app has a tile with its icon. Pick one, and its
+twelve keys appear with three choices under each: the keyboard's shortcut
+(*Vol −*), the app's own use of the key (*Reload* in Chrome, *Rename* in File
+Explorer, *Save As* in Word), or a shortcut you give that app alone — handy
+when one app's F-key is wasted on you. SceneKeys knows the F-keys of about 55
+common apps, including Everything and file managers such as Total Commander,
+Directory Opus, XYplorer and FreeCommander, and keeps them for those apps with
+nothing to set up, even ones already open when SceneKeys starts. For any other
+app, the first time an F-key does its shortcut there, a small tile in the
+corner offers to let the app keep that key instead, once per app and key. The
+desktop has its own tile, separate from File Explorer windows, and an app you
 don't want listed can be hidden.
 
 **English and Simplified Chinese** (简体中文), chosen in Settings or followed
@@ -202,6 +207,11 @@ change them. SceneKeys says so rather than pretending otherwise.
 
 **Does it slow anything down?** No. It only wakes up when an F-key is pressed
 or the window in front changes.
+
+**What if my F-keys stop working after the PC wakes from sleep?** Just after
+waking, Windows can quietly drop a program's keyboard hook. SceneKeys starts
+its key handling afresh a few seconds after the PC wakes or you sign back in,
+and **Restart SceneKeys** in its tray menu does the same by hand.
 
 **Can I take it with me?** Yes, that is the portable download. It keeps its
 settings next to the exe and writes nothing to the registry.
