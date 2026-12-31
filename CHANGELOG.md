@@ -3,6 +3,20 @@
 Dates are the release dates. Versions follow `major.minor.patch`; while
 SceneKeys is at 0.x, anything may still change.
 
+## 0.9.18 — 2026-12-31
+
+Works until 31 May 2027, like 0.9.17. Settings from earlier versions are read as
+they are.
+
+**Settings**
+- Right-click an app's tile for its menu: hide it, remove it, or go back to its
+  known F-keys. It's the same menu as the **⋯** by the app's name.
+- Any app can be hidden now, including one you've set up. Hiding only takes the
+  tile away; the app's F-keys stay as you chose them.
+- Tiles keep their icons while the apps are closed. For that, `settings.ini` now
+  notes where the apps you've set up or hidden are on your PC. It stays on your
+  PC, like everything else in that file.
+
 ## 0.9.17 — 2026-11-29
 
 Works until 31 May 2027. 0.9.5 and every build before it stop changing keys on

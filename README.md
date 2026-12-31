@@ -175,8 +175,8 @@ build stops on is built into it, not checked with a server; opening the download
 page only happens when you click the link.
 
 **It stores** one plain text file, `settings.ini`: your keyboards, your
-shortcuts, and which F-keys each app uses. Nothing else. You can read it in
-Notepad.
+shortcuts, which F-keys each app uses, and where those apps are on your PC (to
+show their icons). Nothing else. You can read it in Notepad.
 
 **What it needs to know** about the app in front is its program name (such as
 `chrome.exe`) and whether it is playing media, which it asks Windows for. It
